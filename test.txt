@@ -1,0 +1,70 @@
+[
+    {
+        "format": 1
+    },
+    {
+        "ID": "5195C7D4E97EF9E",
+        "position": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "references": [
+            "25F7CA42B848CDD"
+        ],
+        "state": 0,
+        "type": ""
+    },
+    {
+        "ID": "4B9833D371C7B15",
+        "position": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "references": [
+            "25F7CA42B848CDD"
+        ],
+        "state": 0,
+        "type": ""
+    },
+    {
+        "ID": "F54BCB6D0685388",
+        "position": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "references": [
+            "25F7CA42B848CDD"
+        ],
+        "state": 0,
+        "type": ""
+    },
+    {
+        "ID": "A244F6BA8F0D3F0",
+        "position": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "references": [
+            "25F7CA42B848CDD"
+        ],
+        "state": 0,
+        "type": ""
+    },
+    {
+        "ID": "C57071FBC9CC65A",
+        "position": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "references": [
+            "25F7CA42B848CDD"
+        ],
+        "state": 0,
+        "type": ""
+    }
+]
